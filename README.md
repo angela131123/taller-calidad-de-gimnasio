@@ -70,3 +70,5 @@ Jest reportó **8 pruebas aprobadas**. La imagen reproduce la salida real del co
 2. Cambiar temporalmente `(N % 5) + 5` a `(N % 5) + 6` en `calculadora.js`. Al ejecutar `npm test`, las dos pruebas del plan anual deben fallar porque el descuento sube al 9 %.
 3. Restaurar `(N % 5) + 5` y repetir `npm test` para comprobar que todas pasan.
 4. Mostrar el historial con `git log --oneline` y explicar cómo se incorporaron la configuración, la lógica, las pruebas y el informe.
+
+github angela: https://github.com/angela131123/taller-calidad-de-gimnasio.git
