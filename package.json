@@ -1,0 +1,12 @@
+{
+  "name": "taller-calidad-gimnasio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Calculadora de membresías de gimnasio con pruebas unitarias",
+  "scripts": {
+    "test": "jest --runInBand"
+  },
+  "devDependencies": {
+    "jest": "29.7.0"
+  }
+}
